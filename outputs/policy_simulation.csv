@@ -1,0 +1,4 @@
+policy,waste_cost,lost_sales_cost,stockout_rate,waste_units,total_cost
+P1 current practice (what was actually prepared),8670.4,9340.0,0.45,567,18010.4
+P2 forecast mean,3956.0,11467.0,0.57,361,15423.0
+P3 cost-optimal quantile (safe qty),8874.8,5634.0,0.26,1600,14508.8
