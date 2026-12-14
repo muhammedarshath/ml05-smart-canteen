@@ -1,0 +1,1 @@
+NFR-02 declaration: costs in Rs per unit from cost_assumption_sheet.csv (illustrative, synthetic); horizon = 13 held-out service days, lunch slot only; demand = synthetic true demand; short-life items (1 day) are fully wasted if unsold, long-life item recovers 90% of cost; max_prep caps every recommendation (NFR-01). Savings are NOT a forecast of real canteen savings.
