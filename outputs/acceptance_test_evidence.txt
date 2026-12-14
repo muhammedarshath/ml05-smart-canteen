@@ -1,0 +1,19 @@
+AT-01 best seller=Tea: 10 forced early sell-out days flagged censored=1. Mean demand estimate above observed sales on those days: +53.7 units. Mean holdout forecast naive=155.6 vs censoring-aware=175.4
+
+AT-02 event cancelled -> forecast (mean units over event days):
+                 with_event  event_cancelled
+item                                        
+Masala Dosa            73.5             66.1
+Packed Biscuits        60.6             53.2
+Samosa                160.3            152.9
+Tea                   186.6            179.3
+Veg Thali              94.4             87.1
+
+AT-03 mentor changes shortage penalty:
+ penalty_multiplier  avg_qty_per_item_day  total_expected_cost  stockout_rate
+                0.5                 129.4              14653.3           0.31
+                1.0                 131.2              14508.8           0.26
+                2.0                 132.3              15700.8           0.23
+                4.0                 133.2              18061.8           0.22
+
+ALL 3 ACCEPTANCE TESTS PASSED
