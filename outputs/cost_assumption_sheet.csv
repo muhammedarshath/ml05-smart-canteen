@@ -1,0 +1,6 @@
+item_id,item,unit_cost,price,shelf_life_days,shortage_penalty,max_prep,cost_of_shortage_Cu,cost_of_extra_Co
+I1,Veg Thali,38,60,1,10,220,32.0,38.0
+I2,Samosa,6,12,1,3,320,9.0,6.0
+I3,Masala Dosa,22,45,1,8,160,31.0,22.0
+I4,Tea,4,10,1,2,400,8.0,4.0
+I5,Packed Biscuits,8,12,30,1,120,5.0,0.7999999999999998
