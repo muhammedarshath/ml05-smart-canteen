@@ -1,0 +1,9 @@
+method,MAE_vs_true_demand,bias_vs_true_demand,MAE_vs_observed_uncensored
+Baseline: rolling-7 mean,22.98,-8.95,15.92
+Baseline: same weekday last week,22.15,-9.72,18.49
+ridge / naive,18.51,-8.92,12.68
+ridge / drop,19.67,-11.03,12.3
+ridge / impute,18.0,-6.89,13.22
+rf / naive,20.54,-10.61,15.69
+rf / drop,22.28,-11.96,16.98
+rf / impute,20.09,-8.53,16.31
