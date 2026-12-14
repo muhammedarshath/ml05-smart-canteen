@@ -3,3 +3,4 @@ numpy
 joblib
 streamlit
 scikit-learn
+plotly
